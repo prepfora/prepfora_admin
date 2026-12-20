@@ -34,6 +34,13 @@ export const URLS = {
 
     // Subjects
     SUBJECTS: "/subjects",
+
+    // Payment Plans (Admin)
+    PAYMENT_PLANS: "/admin/payment-plans",
+    PAYMENT_PLAN_BY_ID: (id: string) => `/admin/payment-plans/${id}`,
+
+    // Payments (Admin)
+    ADMIN_PAYMENTS: "/admin/payments",
 };
 
 

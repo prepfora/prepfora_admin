@@ -9,3 +9,5 @@ export * from "./analytics";
 export * from "./affiliate";
 export * from "./student";
 export * from "./question";
+export * from "./paymentPlan";
+export * from "./payment";

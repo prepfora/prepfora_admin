@@ -2,12 +2,14 @@
 import { useState } from "react";
 import {
     Book,
+    Card,
     ChartSquare,
     CloseCircle,
     Element4,
     Like,
     People,
     Profile2User,
+    ReceiptText,
     Sms,
 } from "iconsax-reactjs";
 
@@ -76,6 +78,18 @@ export default function Sidebar({ admin }: SidebarProps) {
             name: "Affiliates",
             link: "/dashboard/affiliate",
             icon: People,
+            disable: false
+        },
+        {
+            name: "Payment Plans",
+            link: "/dashboard/payment-plans",
+            icon: Card,
+            disable: false
+        },
+        {
+            name: "Payment History",
+            link: "/dashboard/payments",
+            icon: ReceiptText,
             disable: false
         },
         {
