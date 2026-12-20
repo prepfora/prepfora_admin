@@ -12,11 +12,9 @@ import {
     ReceiptText,
     Sms,
 } from "iconsax-reactjs";
-
 import { Logo } from "../icons";
 import { CustomText } from "../ui";
 import { usePathname, useRouter } from "next/navigation";
-
 import { AdminUser } from "@/types/auth";
 import { clearSession } from "@/config/httpService";
 import { LogOut } from "lucide-react";
