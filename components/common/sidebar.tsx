@@ -2,19 +2,19 @@
 import { useState } from "react";
 import {
     Book,
+    Card,
     ChartSquare,
     CloseCircle,
     Element4,
     Like,
     People,
     Profile2User,
+    ReceiptText,
     Sms,
 } from "iconsax-reactjs";
-
 import { Logo } from "../icons";
 import { CustomText } from "../ui";
 import { usePathname, useRouter } from "next/navigation";
-
 import { AdminUser } from "@/types/auth";
 import { clearSession } from "@/config/httpService";
 import { LogOut } from "lucide-react";
@@ -76,6 +76,18 @@ export default function Sidebar({ admin }: SidebarProps) {
             name: "Affiliates",
             link: "/dashboard/affiliate",
             icon: People,
+            disable: false
+        },
+        {
+            name: "Payment Plans",
+            link: "/dashboard/payment-plans",
+            icon: Card,
+            disable: false
+        },
+        {
+            name: "Payment History",
+            link: "/dashboard/payments",
+            icon: ReceiptText,
             disable: false
         },
         {
