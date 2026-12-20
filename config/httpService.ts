@@ -5,7 +5,7 @@ import axios, {
   InternalAxiosRequestConfig,
 } from "axios";
 
-const BASE_URL = "https://prepforabackend-production.up.railway.app";
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL
 
 const ACCESS_TOKEN_KEY = "prepfora_admin_access_token";
 const REFRESH_TOKEN_KEY = "prepfora_admin_refresh_token";
