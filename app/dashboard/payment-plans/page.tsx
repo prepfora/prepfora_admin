@@ -1,5 +1,6 @@
 "use client";
 
+
 import { useMemo, useState } from "react";
 import moment from "moment";
 import { FormikProvider, useFormik } from "formik";
@@ -328,8 +329,8 @@ export default function PaymentPlansPage() {
         durationFilter === "monthly"
             ? "Monthly"
             : durationFilter === "yearly"
-            ? "Yearly"
-            : "All Durations";
+                ? "Yearly"
+                : "All Durations";
 
     return (
         <section className="w-full flex flex-col gap-8 pb-12">
@@ -561,14 +562,14 @@ export default function PaymentPlansPage() {
                         {(durationFilter ||
                             statusFilter !== "all" ||
                             pageSize !== DEFAULT_PAGE_SIZE) && (
-                            <button
-                                type="button"
-                                onClick={handleClearFilters}
-                                className="text-primary-300 font-semibold text-xs sm:text-sm hover:underline cursor-pointer ml-1"
-                            >
-                                Clear Filters
-                            </button>
-                        )}
+                                <button
+                                    type="button"
+                                    onClick={handleClearFilters}
+                                    className="text-primary-300 font-semibold text-xs sm:text-sm hover:underline cursor-pointer ml-1"
+                                >
+                                    Clear Filters
+                                </button>
+                            )}
                     </div>
                 </div>
 
@@ -721,8 +722,8 @@ export default function PaymentPlansPage() {
                                             {togglingPlanId === plan.id
                                                 ? "Saving..."
                                                 : plan.is_active
-                                                ? "Active"
-                                                : "Inactive"}
+                                                    ? "Active"
+                                                    : "Inactive"}
                                         </span>
                                     </div>
 
